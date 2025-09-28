@@ -1,0 +1,9 @@
+##########################################################
+1. User should configure only single file for
+    Client creds
+    Scopes
+    API resources
+    Query String   -- This can include filters, include, page limit, page offset etc etc
+
+
+2. Put all the modules to import in requirements.txt file and import them in one go

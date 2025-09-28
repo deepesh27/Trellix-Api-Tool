@@ -1,0 +1,16 @@
+
+# text_widget = tk.Text(root)
+# text_widget.grid(row=0, column=2)
+#
+#
+# initial_text = """This is line one.
+# This is the second line, which might be a bit longer.
+# You can edit this text.
+# Use standard copy/paste operations.
+# The widget supports multiple lines natively.
+# """
+# fileName= Path(__file__).parent.parent.absolute()/"output"/"groups.json"
+# with open(fileName, 'r', encoding='utf-8') as f:
+#     initial_text =f.read()
+
+# text_widget.insert(tk.END, initial_text)

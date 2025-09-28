@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.sqlite3
+*.db
+*.pkl
+*.faiss
+*.xlsx
+*.json
+
+# Ignore output and log/vector db folders
+output/
+output_perf_pod/
+llm/log_analyzer/log_db/
+llm/openapi_spec/vector_db/
+ui/log_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.env
+*.bak
+*.tmp
+

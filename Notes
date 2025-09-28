@@ -1,0 +1,28 @@
+#########################
+
+1. In one file name e.g. "KCToken.py" we can create multiple classes and methods
+2. We can choose any of the python configuration files, eg ini, yaml etc based on need to need basi
+
+
+
+
+
+#########################
+Changes- What is done
+#########################
+
+chatbot.py contains, pandas agent for chat
+chatbot_api_data.py is imported/copied from another machine for chat
+
+
+
+################ PERF POD CLIENT CREDS   #######################
+
+{
+    "client_id": "7ed02bb88fba0f16db28041c35fa59da",
+    "client_secret": "oY6qAPUR8GGAOSEmhWI6zrbBjXesDdT0",
+    "scopes": "epo.tasks.r epo.tasks.w epo.grps.r epo.grps.w epo.device.r epo.device.w epo.taggroup.r epo.taggroup.w epo.tags.w epo.tags.r",
+    "api_key": "VUM5cjBGclBQeVJoMU04YVc4cE44VFJ3aEN1ZitmVDY1ckoxRThoRTVwODpuby1yZWdpb24"
+}
+
+################ PERF POD CLIENT CREDS   #######################

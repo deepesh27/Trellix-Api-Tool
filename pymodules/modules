@@ -1,0 +1,4 @@
+; config files can contains only key and value pairs, but it will be difficult to read them cleanly
+; means you need to read whole file and make sure to break the lines etc
+[MODULES]
+modules_names = requests, pandas, openpyxl

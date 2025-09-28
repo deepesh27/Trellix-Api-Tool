@@ -1,0 +1,4 @@
+; These are my KC creds for mapi0 pod dev cluster
+; This url can he hard coded
+[KCServer]
+server_url = https://preprod.auth.trellix.com/auth/realms/IAM/protocol/openid-connect/token
